@@ -58,7 +58,11 @@ body {
 }
 
 .site-title {
-    font-size: 1.2rem;
+    font-size: 1.5rem;
+    color: pink;
+    /* Changed to pink */
+    padding: 0.25rem 0.5rem;
+    border-radius: 6px;
 }
 
 .site-nav ul {
@@ -98,6 +102,10 @@ body {
     width: 140px;
     height: 140px;
     object-fit: cover;
+    color: pink;
+    /* Profile image now pink instead of glow */
+    border: 3px solid pink;
+    /* Optional: add border for effect */
 }
 
 /* Projects */
@@ -119,6 +127,7 @@ body {
     border-radius: var(--radius);
     padding: 1rem;
     box-shadow: 0 2px 4px rgba(0, 0, 0, .05);
+    transition: transform 0.3s ease, border-color 0.3s ease;
 }
 
 .project-card h3 {
@@ -140,6 +149,12 @@ body {
     text-decoration: underline;
 }
 
+.project-card:hover {
+    transform: translateY(-5px);
+    border: 2px solid pink;
+    /* Pink effect on hover */
+}
+
 /* Responsive */
 @media (min-width: 700px) {
     .projects-grid {
@@ -157,142 +172,4 @@ body {
 
 .site-footer a {
     color: var(--accent);
-}
-
-/* === Rainbow Glow Keyframes === */
-@keyframes rainbow-glow {
-    0% {
-        box-shadow: 0 0 10px 2px red;
-        color: red;
-    }
-
-    16% {
-        box-shadow: 0 0 10px 2px orange;
-        color: orange;
-    }
-
-    33% {
-        box-shadow: 0 0 10px 2px yellow;
-        color: yellow;
-    }
-
-    50% {
-        box-shadow: 0 0 10px 2px lime;
-        color: lime;
-    }
-
-    66% {
-        box-shadow: 0 0 10px 2px blue;
-        color: blue;
-    }
-
-    83% {
-        box-shadow: 0 0 10px 2px indigo;
-        color: indigo;
-    }
-
-    100% {
-        box-shadow: 0 0 10px 2px violet;
-        color: violet;
-    }
-}
-
-/* Profile image with glowing rainbow */
-.about-grid img {
-    border-radius: 50%;
-    width: 140px;
-    height: 140px;
-    object-fit: cover;
-    animation: rainbow-glow 4s infinite alternate;
-}
-
-/* Project cards rainbow glow */
-.project-card {
-    background: #f9fafb;
-    border-radius: var(--radius);
-    padding: 1rem;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, .05);
-    transition: transform 0.3s ease;
-}
-
-.project-card:hover {
-    animation: rainbow-glow 2s infinite;
-    transform: translateY(-5px);
-}
-
-/* Header site-title rainbow glow */
-.site-title {
-    font-size: 1.5rem;
-    animation: rainbow-glow 5s infinite alternate;
-    padding: 0.25rem 0.5rem;
-    border-radius: 6px;
-}
-
-/* === Rainbow Glow Keyframes === */
-@keyframes rainbow-glow {
-    0% {
-        box-shadow: 0 0 10px 2px red;
-        color: red;
-    }
-
-    16% {
-        box-shadow: 0 0 10px 2px orange;
-        color: orange;
-    }
-
-    33% {
-        box-shadow: 0 0 10px 2px yellow;
-        color: yellow;
-    }
-
-    50% {
-        box-shadow: 0 0 10px 2px lime;
-        color: lime;
-    }
-
-    66% {
-        box-shadow: 0 0 10px 2px blue;
-        color: blue;
-    }
-
-    83% {
-        box-shadow: 0 0 10px 2px indigo;
-        color: indigo;
-    }
-
-    100% {
-        box-shadow: 0 0 10px 2px violet;
-        color: violet;
-    }
-}
-
-/* Profile image with glowing rainbow */
-.about-grid img {
-    border-radius: 50%;
-    width: 140px;
-    height: 140px;
-    object-fit: cover;
-    animation: rainbow-glow 4s infinite alternate;
-}
-
-/* Project cards rainbow glow */
-.project-card {
-    background: #f9fafb;
-    border-radius: var(--radius);
-    padding: 1rem;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, .05);
-    transition: transform 0.3s ease;
-}
-
-.project-card:hover {
-    animation: rainbow-glow 2s infinite;
-    transform: translateY(-5px);
-}
-
-/* Header site-title rainbow glow */
-.site-title {
-    font-size: 1.5rem;
-    animation: rainbow-glow 5s infinite alternate;
-    padding: 0.25rem 0.5rem;
-    border-radius: 6px;
 }
